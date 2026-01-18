@@ -105,7 +105,7 @@ st.sidebar.header("🔎 Filtros")
 
 regex_busca = st.sidebar.text_input(
     "Buscar por regex",
-    value="inscri(c|ç)(a|ã)o(s)?",
+    value="",
     help="Ex: edital|inscrição|enem|usp"
 )
 
