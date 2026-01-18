@@ -143,3 +143,15 @@ for n in noticias_filtradas:
         st.markdown(f"📌 **Categorias:** {', '.join(n['categorias']) or '—'}")
         st.markdown(n["summary"])
         st.markdown(f"🔗 [Acessar notícia]({n['link']})")
+
+st.markdown("---")
+st.markdown(
+    """
+    # 🙋 Sobre o Autor
+    ## 📫 Contato
+
+    - Email: felipperodrigues00@gmail.com
+    - LinkedIn: https://www.linkedin.com/in/felippe-santos-54058111a/
+    - Medium: https://medium.com/@felipperodrigues00
+    """
+)
